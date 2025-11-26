@@ -1,4 +1,6 @@
 # Bike-sale-forecasting
+
+#Project 1 : Bikes Sales Forecasting(https://usmanoyebiyi.github.io/)
 Power BI &amp; Python project analysing bike sales, customer loyalty, and forecasting demand
 # Bike Sales Forecasting & Customer Loyalty Analysis
 
