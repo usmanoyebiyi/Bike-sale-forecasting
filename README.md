@@ -53,7 +53,8 @@ Key findings include:
 - **Weekend Demand:** Fridays and Saturdays consistently show higher volumes  
 - **Growth Trend:** Forecasts indicate steady upward trajectory with seasonal fluctuations  
 
-![Forecast Screenshot](images/forecast-units.png)  
+![Forecast Screenshot](images/forecast-units<img width="1709" height="766" alt="sales_forecast png" src="https://github.com/user-attachments/assets/daa2c9af-13ed-4faa-9f1d-829b8279aea3" />
+.png)  
 *30‑day forecast showing weekend peaks and summer seasonality.*
 
 ---
